@@ -1,0 +1,29 @@
+{
+  "sources": [
+    {
+      "name": "Example Private Jobs Group",
+      "invite": "https://t.me/+REPLACE_WITH_YOUR_INVITE",
+      "match_title": "Example Jobs Group",
+      "web_preview": false
+    },
+    {
+      "name": "Example Public Jobs Channel",
+      "username": "example_jobs_channel",
+      "web_preview": true
+    }
+  ],
+  "filters": {
+    "location": [
+      "warszawa",
+      "warsaw",
+      "варшава",
+      "варшаве",
+      "remote",
+      "zdalnie",
+      "удаленно"
+    ],
+    "minimum_hourly_pln": 30,
+    "skip_food_sector": true,
+    "allow_unknown_pay": true
+  }
+}
